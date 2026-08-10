@@ -1,0 +1,5 @@
+import { Link } from 'react-router-dom'
+import SectionTitle from '../components/SectionTitle'
+import MenuCard from '../components/MenuCard'
+import menu from '../data/menu.json'
+export default function Menu(){return <main><section className="bg-ink py-24 text-center text-white"><p className="eyebrow">Seasonal dining</p><h1 className="mt-3 font-display text-5xl">The menu</h1><p className="mx-auto mt-4 max-w-xl text-stone-300">Our current selection changes with the market. Please let us know about any dietary needs when reserving.</p></section><section className="section"><div className="shell"><SectionTitle kicker="À la carte" title="Made for sharing."/><div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{menu.map(item=><MenuCard key={item.name} item={item}/>)}</div><div className="mt-14 bg-gold p-9 text-center text-white"><p className="font-display text-3xl">Ready to join us?</p><Link className="button-outline mt-4" to="/reservation">Book your table</Link></div></div></section></main>}

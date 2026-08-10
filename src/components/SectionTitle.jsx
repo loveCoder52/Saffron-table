@@ -1,0 +1,2 @@
+import { motion } from 'framer-motion'
+export default function SectionTitle({kicker,title,copy,center=false}){return <motion.div initial={{opacity:0,y:18}} whileInView={{opacity:1,y:0}} viewport={{once:true}} className={center?'mx-auto max-w-2xl text-center':'max-w-2xl'}><p className="eyebrow">{kicker}</p><h2 className="mt-3 font-display text-4xl leading-tight sm:text-5xl">{title}</h2>{copy&&<p className="mt-4 leading-7 text-stone-600 dark:text-stone-300">{copy}</p>}</motion.div>}

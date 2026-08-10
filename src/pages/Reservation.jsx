@@ -1,0 +1,3 @@
+import SectionTitle from '../components/SectionTitle'
+import ReservationForm from '../components/ReservationForm'
+export default function Reservation(){return <main><section className="bg-ink py-24 text-center text-white"><p className="eyebrow">Saffron Table</p><h1 className="mt-3 font-display text-5xl">Reserve a table</h1></section><section className="section"><div className="shell grid max-w-4xl gap-12 md:grid-cols-2"><div><SectionTitle kicker="Your evening" title="We look forward to welcoming you."/><p className="mt-5 leading-7 text-stone-600 dark:text-stone-300">Reservations are held for 15 minutes. For groups of 7+, celebrations or accessibility needs, please call +91 731 555 0188.</p></div><ReservationForm/></div></section></main>}
